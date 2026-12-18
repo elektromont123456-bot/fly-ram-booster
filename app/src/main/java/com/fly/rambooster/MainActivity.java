@@ -155,7 +155,9 @@ public class MainActivity extends Activity {
             .setTitle("Создать SWAP 128 МБ?")
             .setMessage("Программа проверит Root и наличие mkswap/swapon. Если инструменты отсутствуют, файл не будет создан. Если команда включения завершится ошибкой, программа удалит созданный файл. SWAP на карте памяти может работать медленно и увеличивать её износ.")
             .setNegativeButton("Отмена", null)
-            .setPositiveButton("Продолжить", new android.content.DialogInterface.OnClickListener() {\n                @Override public void onClick(android.content.DialogInterface dialog, int which) { createSwap(); }\n            })
+            .setPositiveButton("Продолжить", new android.content.DialogInterface.OnClickListener() {
+                @Override public void onClick(android.content.DialogInterface dialog, int which) { createSwap(); }
+            })
             .show();
     }
 
