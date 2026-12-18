@@ -1,4 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.fly.rambooster">
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <application android:label="Fly RAM Booster" android:theme="@android:style/Theme.Holo.Light" android:allowBackup="false">
         <activity android:name=".MainActivity" android:label="Fly RAM Booster">
             <intent-filter>
